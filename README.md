@@ -180,5 +180,5 @@ Gap interview with the leaving member, conflict detection with sensitive-data re
 
 ## Team
 
-Built at CodePune hackathon by **Gauri** ([@GaurisharmaO](https://github.com/GaurisharmaO)) , **Gunjan Panwar** ([@gunjanpanwar-collab](https://github.com/gunjanpanwar-collab)), **Stuti** ([@Stuti-2009](https://github.com/Stuti-2009)) and  **vaibhavi lamba**.
+Built at CodePune hackathon by **Gunjan Panwar** ([@gunjanpanwar-collab](https://github.com/gunjanpanwar-collab))
 
